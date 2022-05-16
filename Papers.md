@@ -1,1 +1,4 @@
 - Resource Constrained Deep Reinforcement Learning: https://arxiv.org/pdf/1812.00600.pdf
+- Project setup paper (sections 1 and 2 only): https://pure.tudelft.nl/ws/portalfiles/portal/113457514/energies_15_01389_v3.pdf
+- DRL with constraints via penalties: https://arxiv.org/pdf/2112.11461.pdf
+- AC OPF: https://www-sciencedirect-com.tudelft.idm.oclc.org/science/article/pii/S2352484721012737
